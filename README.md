@@ -33,7 +33,7 @@ A product for the Polish market (weddings, proms, birthdays, company parties). I
 
 I'm the solo founder. I own the product, the UX decisions, the architecture decisions, payments, releases and legal compliance (GDPR, Polish consumer law, terms of service, the EU Digital Services Act notice form).
 
-I build the software with AI coding agents (Claude Code and OpenAI Codex): I set the requirements and the project standards, make the product and technical decisions, accept the changes and own quality, testing and security.
+I build all of the software, from the database and payments to testing and deployment, using AI tools (Claude Code, Codex).
 
 ## In numbers (21 December 2026)
 
@@ -93,9 +93,9 @@ flowchart LR
 7. **Monitoring without paid tools.** Every hour a synthetic guest goes through the whole upload journey in production, in a hidden album. Hourly and daily health checks cover the payment key, e-mail delivery, DNS and slow steps. An external Cloudflare Worker checks that the monitor itself is alive. The database is backed up weekly, encrypted with a key only I hold.
 8. **Feature flags instead of staging.** New features ship hidden behind a flag in the database (off, testers only, everyone) and can be switched off instantly without a deploy.
 
-## How I work with AI agents
+## How I work
 
-- **Written rules for the agents** (an `AGENTS.md` file): hard rules such as zero running costs until the first sale, RLS on every table and "the server decides", plus the conventions of the codebase and the decisions behind them.
+- **Written project rules** (`AGENTS.md`): hard rules such as zero running costs until the first sale, RLS on every table and "the server decides", plus the conventions of the codebase and the decisions behind them.
 - **Specs before code.** Larger work starts as a task file with scope, acceptance criteria and what not to touch.
 - **Small pull requests, tested before review.** Every change runs type checks, linting, unit tests, Playwright in two browser engines, Deno tests for the functions and pgTAP for the database (GitHub Actions).
 - **Audit rounds before launch** covering security, payments, privacy and performance.
