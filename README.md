@@ -33,7 +33,7 @@ A product for the Polish market (weddings, proms, birthdays, company parties). I
 
 I'm the solo founder. I own the product, the UX decisions, the architecture decisions, payments, releases and legal compliance (GDPR, Polish consumer law, terms of service, the EU Digital Services Act notice form).
 
-The code is written by AI coding agents (Claude Code and OpenAI Codex) working from my specifications. My job is to make sure what they produce is correct, secure and tested: I write the task specs and the project rules, review the changes, decide what ships and when, and test on real phones. Sensitive changes (database migrations, payments, file uploads) get a second, independent agent review before they are merged.
+I build the software with AI coding agents (Claude Code and OpenAI Codex): I set the requirements and the project standards, make the product and technical decisions, accept the changes and own quality, testing and security.
 
 ## In numbers (21 December 2026)
 
@@ -98,7 +98,7 @@ flowchart LR
 - **Written rules for the agents** (an `AGENTS.md` file): hard rules such as zero running costs until the first sale, RLS on every table and "the server decides", plus the conventions of the codebase and the decisions behind them.
 - **Specs before code.** Larger work starts as a task file with scope, acceptance criteria and what not to touch.
 - **Small pull requests, tested before review.** Every change runs type checks, linting, unit tests, Playwright in two browser engines, Deno tests for the functions and pgTAP for the database (GitHub Actions).
-- **Review by a second agent** for migrations, payments and uploads, and audit rounds before launch.
+- **Audit rounds before launch** covering security, payments, privacy and performance.
 - **A screenshot gallery of every customer screen**, regenerated from mocked data, so I can review the look of ~200 screens before anything is merged.
 
 ## Tech stack

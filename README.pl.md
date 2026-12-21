@@ -18,7 +18,7 @@ Od pierwszego commita 30 października 2026 do prawdziwych płatności (BLIK i k
 
 Samodzielnie prowadzę cały projekt: produkt, wygląd, decyzje techniczne, płatności, wdrożenia i wymagania prawne (RODO, prawa konsumenta, regulamin, zgłoszenia treści z DSA).
 
-Kod piszą agenci AI (Claude Code i OpenAI Codex) według moich specyfikacji. Moje zadanie to dopilnować, żeby to, co powstaje, było poprawne, bezpieczne i przetestowane: rozpisuję zadania i zasady projektu, przeglądam zmiany, decyduję, co i kiedy trafia na produkcję, i testuję na prawdziwych telefonach. Zmiany w bazie, płatnościach i wysyłaniu plików przechodzą przed scaleniem przegląd drugiego, niezależnego agenta.
+Tworzę oprogramowanie z agentami AI (Claude Code i OpenAI Codex): ustalam wymagania i standardy projektu, podejmuję decyzje produktowe i techniczne, odbieram zmiany i odpowiadam za jakość, testy i bezpieczeństwo.
 
 ## W liczbach (21 grudnia 2026)
 
