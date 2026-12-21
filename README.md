@@ -33,7 +33,7 @@ A product for the Polish market (weddings, proms, birthdays, company parties). I
 
 I'm the solo founder. I own the product, the UX decisions, the architecture decisions, payments, releases and legal compliance (GDPR, Polish consumer law, terms of service, the EU Digital Services Act notice form).
 
-I build all of the software, from the database and payments to testing and deployment, using AI tools (Claude Code, Codex).
+I build all of the software, from the app and the database to the tests, using AI tools (Claude Code, Codex).
 
 ## In numbers (21 December 2026)
 
